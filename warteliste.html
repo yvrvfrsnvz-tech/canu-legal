@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Canu – Warteliste</title>
+<meta name="description" content="Canu, die App für Dich &amp; deinen Hund. Trag dich in die Warteliste ein und erfahre als Erstes, wann Canu im App Store und bei Google Play ist.">
+<meta property="og:title" content="Canu, die App für Dich &amp; deinen Hund">
+<meta property="og:description" content="Futter, kcal, Gewicht und Impfpass in einer App. Start am 1. Januar 2027.">
+<style>
+  :root { color-scheme: light; --bg: #F5E8D9; --card: #FFF9F1; --text: #2B2A22; --muted: #6B6352; --primary: #3F5228; --accent: #C2402A; --line: #E6D6C3; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 40px 20px 64px; }
+  .logo { width: 112px; height: auto; display: block; margin: 0 auto 20px; }
+  h1 { color: var(--primary); font-size: 2rem; line-height: 1.2; text-align: center; margin: 0 0 12px; }
+  .lead { text-align: center; color: var(--muted); margin: 0 0 28px; }
+  .date { display: inline-block; background: var(--primary); color: #fff; border-radius: 999px; padding: 4px 14px; font-weight: 600; font-size: .95rem; }
+  .features { list-style: none; padding: 0; margin: 0 0 32px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .features li { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; }
+  .features strong { display: block; color: var(--primary); }
+  .features span { color: var(--muted); font-size: .92rem; }
+  .signup { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 24px 20px; text-align: center; }
+  .signup h2 { margin: 0 0 8px; font-size: 1.3rem; color: var(--primary); }
+  .signup p { margin: 0 0 16px; }
+  .btn { display: inline-block; background: var(--accent); color: #fff; border: 0; border-radius: 999px; padding: 14px 28px; font: inherit; font-weight: 700; cursor: pointer; text-decoration: none; }
+  .btn:focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; }
+  .small { font-size: .85rem; color: var(--muted); }
+  .frame { width: 100%; min-height: 520px; border: 0; display: block; margin-top: 8px; }
+  h3 { font-size: 1rem; margin: 32px 0 6px; }
+  footer { margin-top: 32px; font-size: .9rem; text-align: center; }
+  a { color: var(--primary); }
+  @media (max-width: 420px) { .features { grid-template-columns: 1fr; } h1 { font-size: 1.7rem; } }
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="canu-logo.svg" alt="Canu">
+  <h1>Canu, die App für Dich &amp; deinen Hund</h1>
+  <p class="lead">Futter scannen, kcal im Blick, Gewicht verfolgen, Impfpass immer dabei.<br><span class="date">Start am 1. Januar 2027</span></p>
+
+  <ul class="features">
+    <li><strong>kcal-Tagebuch</strong><span>Tagesbedarf nach NRC 2006, Mahlzeiten und Leckerli</span></li>
+    <li><strong>Futter-Scan</strong><span>Barcode oder Etikett fotografieren</span></li>
+    <li><strong>Gewicht</strong><span>Verlauf mit Prognose zum Zielgewicht</span></li>
+    <li><strong>Spaziergänge</strong><span>Per GPS oder von Hand eintragen</span></li>
+    <li><strong>Dokumente</strong><span>Impfpass, Chip, Versicherung, mit Erinnerung</span></li>
+    <li><strong>Für die Familie</strong><span>Mehrere Hunde, Hund teilen</span></li>
+  </ul>
+
+  <section class="signup" id="anmelden">
+    <h2>Trag dich in die Warteliste ein</h2>
+    <p>Wir schreiben dir einmal, sobald Canu im App Store und bei Google Play ist. Sonst nichts.</p>
+    <div id="form-slot">
+      <button class="btn" type="button" id="load-form">Zur Anmeldung</button>
+      <p class="small" style="margin-top:12px">Das Formular kommt von unserem E-Mail-Dienst Brevo. Erst mit dem Klick wird es geladen und deine IP-Adresse an Brevo übertragen.</p>
+    </div>
+    <p class="small" id="form-missing" hidden>Die Anmeldung öffnet in Kürze. Schau bald wieder vorbei.</p>
+  </section>
+
+  <h3>Datenschutz-Hinweis zur Warteliste</h3>
+  <p class="small">Für die Warteliste speichern wir deine E-Mail-Adresse, den Zeitpunkt deiner Anmeldung und deiner Bestätigung sowie die dabei übertragene IP-Adresse. Du bekommst zuerst eine E-Mail mit einem Bestätigungslink (Double-Opt-in); erst danach stehst du auf der Liste. Zweck ist allein die einmalige Nachricht zum Start von Canu. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), die du jederzeit über den Abmeldelink in jeder E-Mail oder per E-Mail an uns widerrufen kannst. Die Daten verarbeitet für uns Brevo (Brevo SAS, 17 rue de Salneuve, 75017 Paris, Frankreich) als Auftragsverarbeiter. Nach der Start-Nachricht, spätestens am 31. März 2027, löschen wir die Liste. Verantwortlicher und deine Rechte: siehe <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+
+  <footer><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutzerklärung</a></footer>
+</main>
+<script>
+  // Public Brevo form URL (Brevo → Marketing → Forms → form → Share → "Form URL"). Not a secret.
+  const BREVO_FORM_URL = '';
+
+  const slot = document.getElementById('form-slot');
+  if (!BREVO_FORM_URL) {
+    slot.hidden = true;
+    document.getElementById('form-missing').hidden = false;
+  } else {
+    document.getElementById('load-form').addEventListener('click', () => {
+      const frame = document.createElement('iframe');
+      frame.className = 'frame';
+      frame.src = BREVO_FORM_URL;
+      frame.title = 'Anmeldung zur Canu-Warteliste';
+      frame.setAttribute('loading', 'eager');
+      slot.replaceChildren(frame);
+    });
+  }
+</script>
+</body>
+</html>
